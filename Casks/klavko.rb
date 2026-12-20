@@ -1,6 +1,6 @@
 cask "klavko" do
-  version "1.7.0"
-  sha256 "3680b4faec839b4ee56a4732e18bb4180d21ebf20f51612a89de7404624a85b6"
+  version "1.8.0"
+  sha256 "bfd52ff510ae90f19029ceb9cf7648dde2e335a1471ecbc957a3e04d66dfb366"
 
   url "https://github.com/stepsergius/Klavko/releases/download/v#{version}/Klavko-#{version}.zip"
   name "Klavko"
